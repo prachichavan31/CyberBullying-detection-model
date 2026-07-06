@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+passlib[bcrypt]
+python-jose
+pydantic[email]
+transformers
+torch
+scikit-learn
+joblib
+openai-whisper
+python-multipart
+numpy
+pandas
+textblob
